@@ -7,6 +7,33 @@
 	"items": [
 		
 			{
+				"id": "http://thedimpause.micro.blog/2026/11/29/ian-m-is-drinking-a.html",
+				"title": "Ian M. is drinking a Jemima\u0026apos;s Pitchfork by  Glamorgan Brewing Co at Untappd at Home",
+				"content_html": "",
+				"content_text": "\n",
+				"date_published": "2026-11-29T15:21:02+00:00",
+				"url": "https://thedimpau.se/2026/11/29/ian-m-is-drinking-a.html",
+				"tags": ["Beer","Untappd"]
+			},
+			{
+				"id": "http://thedimpause.micro.blog/2026/11/28/location-check-in-oxwich-bay.html",
+				
+				"content_html": "<p><a href=\"https://maps.apple.com/?q=51.555720,-4.162611&amp;ll=51.555720,-4.162611\">Location</a> check in — Oxwich Bay Hotel, in a Secret Garden Pod!<br>🗺 <a href=\"https://www.openstreetmap.org/#map=16/51.55572002819142/-4.162610547008325\">Map of area</a></p>\n",
+				"content_text": "[Location](https://maps.apple.com/?q=51.555720,-4.162611&ll=51.555720,-4.162611) check in — Oxwich Bay Hotel, in a Secret Garden Pod!<br>🗺 [Map of area](https://www.openstreetmap.org/#map=16/51.55572002819142/-4.162610547008325)\n",
+				"date_published": "2026-11-28T17:15:37+00:00",
+				"url": "https://thedimpau.se/2026/11/28/location-check-in-oxwich-bay.html",
+				"tags": ["Location"]
+			},
+			{
+				"id": "http://thedimpause.micro.blog/2026/11/28/oxwich-beach-this-afternoon-going.html",
+				
+				"content_html": "<p>Oxwich Beach this afternoon</p>\n<img src=\"uploads/2026/mood-1795877246150.jpg\" alt=\"A sandy beach with scattered rocks features a bride and groom posing for photos while other people walk nearby under a partly cloudy sky.\">\n<p>Going to the <a href=\"https://beachhouseoxwich.co.uk/\">Beach House</a> restaurant this evening</p>\n<img src=\"uploads/2026/mood-1795877663075.jpg\" alt=\"A rustic stone and wood building sits near a body of water under a cloudy sky.\">\n",
+				"content_text": "Oxwich Beach this afternoon\n\n<img src=\"uploads/2026/mood-1795877246150.jpg\" alt=\"A sandy beach with scattered rocks features a bride and groom posing for photos while other people walk nearby under a partly cloudy sky.\">\n\nGoing to the [Beach House](https://beachhouseoxwich.co.uk/) restaurant this evening\n\n<img src=\"uploads/2026/mood-1795877663075.jpg\" alt=\"A rustic stone and wood building sits near a body of water under a cloudy sky.\">\n\n\n\n\n",
+				"date_published": "2026-11-28T17:02:07+00:00",
+				"url": "https://thedimpau.se/2026/11/28/oxwich-beach-this-afternoon-going.html",
+				"tags": ["Photography"]
+			},
+			{
 				"id": "http://thedimpause.micro.blog/2026/11/28/141919.html",
 				"title": "Ian M. is drinking an Atlantic by  Sharp\u0026apos;s Brewery at Oxwich Bay Hotel",
 				"content_html": "",
